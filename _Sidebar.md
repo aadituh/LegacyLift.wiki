@@ -13,6 +13,7 @@
    [[Verification Against GnuCOBOL|Verification-Against-GnuCOBOL]]  
    [[Demo Project Walkthrough|Demo-Project-Walkthrough]]  
    [[Account and Authentication|Account-and-Authentication]]  
+   [[AI Review|AI-Review]]  
 </details>
 
 <details open>
@@ -37,4 +38,6 @@
    [[Download Generated Python|Download-Generated-Python]]  
    [[Convert Standalone Programs|Convert-Standalone-Programs]]  
    [[Create an Account and Sign In|Create-an-Account-and-Sign-In]]  
+   [[Request an AI Review|Request-an-AI-Review]]  
+   [[Edit Generated Python|Edit-Generated-Python]]  
 </details>
