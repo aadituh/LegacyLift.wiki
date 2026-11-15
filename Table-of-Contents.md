@@ -1,4 +1,4 @@
-**Authors:** Spencer Peloquin, Aaditya Ghimire
+**Authors:** Spencer Peloquin, Aaditya Ghimire, Darius Itam
 
 1. [[Home]]
 1. [[Glossary and Definitions|Glossary-and-Definitions]]
@@ -10,6 +10,7 @@
     1. [[Verification Against GnuCOBOL|Verification-Against-GnuCOBOL]]
     1. [[Demo Project Walkthrough|Demo-Project-Walkthrough]]
     1. [[Account and Authentication|Account-and-Authentication]]
+    1. [[AI Review|AI-Review]]
 1. [[Interfaces|Interfaces]]
     1. [[Upload Page|Upload-Page]]
     1. [[Analyze Page|Analyze-Page]]
@@ -26,6 +27,8 @@
     1. [[Download Generated Python|Download-Generated-Python]]
     1. [[Convert Standalone Programs|Convert-Standalone-Programs]]
     1. [[Create an Account and Sign In|Create-an-Account-and-Sign-In]]
+    1. [[Request an AI Review|Request-an-AI-Review]]
+    1. [[Edit Generated Python|Edit-Generated-Python]]
 
 Design presentation topics mapped into this wiki include the solution process flow, major functional components, Upload / Convert / Export GUI, GnuCOBOL proof, and AI review as advice on top of verification.
 
@@ -38,4 +41,4 @@ Each page has an owner: the member who builds that part of LegacyLift. The owner
 | Aaditya Ghimire | Runner, verification, Docker Compose | Verification Against GnuCOBOL, Verify COBOL and Python Output, Run LegacyLift Locally, Demo Project Walkthrough, Load Demo Project, Batch Conversion Page, Convert Standalone Programs |
 | Justin Tendilla | Dependency, verification, and audit views | Analyze Page, Convert Page, Export Page, Download Generated Python |
 | Jordan Kemelhar | User accounts and private projects | Account and Authentication, Project Upload and Analysis, Upload Page, Upload Project Files |
-| Darius Itam | Login and AI review | Login and Registration, Create an Account and Sign In |
+| Darius Itam | Login and AI review | Login and Registration, Create an Account and Sign In, AI Review, Request an AI Review, Edit Generated Python |
