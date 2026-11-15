@@ -6,9 +6,12 @@
 Developed by: LegacyLift Team, Old Dominion University CS411W
 
 # What is LegacyLift?
-LegacyLift is an AI-assisted legacy code analysis and modernization toolchain. It ingests COBOL programs and procedures, performs automated parsing, dependency mapping, and data-flow analysis, then uses rule-based conversion (with Gemini / RAG-assisted review) to produce functionally equivalent modern Python. The goal is to reduce security risk and technical debt while preserving critical business logic—especially for small and medium financial and accounting firms.
 
-As of 2026, about 95% of U.S. ATM transactions still run on COBOL-based systems, and over 60% of U.S. hospitals run critical applications on legacy software such as COBOL and Fortran. LegacyLift proposes an AI-driven pipeline that analyzes dependencies and incrementally converts legacy systems to modern infrastructure while keeping compatibility with existing data and workflows.
+As of 2026, over 95% of U.S. ATM transactions still run on COBOL-based systems, and over 60% of U.S. hospitals run critical applications on legacy software such as COBOL and Fortran. LegacyLift is an AI-assisted legacy code analysis and modernization toolchain that analyzes dependencies and incrementally converts legacy systems to modern infrastructure while keeping compatibility with existing data and workflows.
+
+LegacyLift ingests COBOL programs and procedures, performs automated parsing, dependency mapping, and data-flow analysis, then uses rule-based conversion (with Gemini / RAG-assisted review) to produce functionally equivalent modern Python. The goal of LegacyLift is to reduce security risk and technical debt while preserving critical business logic—especially for small and medium financial and accounting firms.
+
+
 
 # How Does LegacyLift Work?
 LegacyLift allows you to:
