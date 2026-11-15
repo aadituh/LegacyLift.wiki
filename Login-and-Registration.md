@@ -1,7 +1,7 @@
-**Authors:** Spencer Peloquin
+**Authors:** Jordan Kemelhar
 
 # Login and Registration
-Users register and sign in so projects stay private to their account. The design presentation keeps login simple so demo time stays on the GnuCOBOL proof.
+Users register and sign in so projects stay private to their account.
 
 ## Registration rules (requirements §3.1.1)
 * Username 3–30 characters: letters, digits, underscores only.  
@@ -9,9 +9,8 @@ Users register and sign in so projects stay private to their account. The design
 * Failed rules show a message naming the rule; duplicate usernames are rejected.  
 * Passwords stored only as salted hashes.
 
-## Login behaviour (requirements §3.1.2)
+## Login behavior (requirements §3.1.2)
 * Matching credentials start a session; wrong credentials show a generic error.  
-* Five failed attempts lock the account out of login for 30 minutes.  
 * Log Out ends the session and returns to the login page.
 
 ## Usability (requirements §3.2.4)
