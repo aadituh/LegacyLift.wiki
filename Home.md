@@ -13,8 +13,8 @@ LegacyLift ingests COBOL programs and procedures, performs automated parsing, de
 
 
 
-# How Does LegacyLift Work?
-LegacyLift allows you to:
+# How Does the LegacyLift Framework Operate?
+LegacyLift allows a user to:
 * Upload COBOL programs (`.cbl` / `.cob`), copybooks (`.cpy`), and data files (`.dat`) as one project (up to ten files)
 * Analyze divisions, fields, paragraphs, and every COPY, CALL, and PERFORM link
 * Convert each program to Python with fixed rules; unsupported lines become review notes (never guessed)
