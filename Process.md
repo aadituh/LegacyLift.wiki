@@ -1,4 +1,4 @@
-**Authors:** Spencer Peloquin
+**Authors:** Spencer Peloquin, Darius Itam
 
 # Processes
 Key processes users and operators engage with in LegacyLift. Each linked page describes a workflow from the product requirements and design presentation.
@@ -8,6 +8,7 @@ Key processes users and operators engage with in LegacyLift. Each linked page de
 * [[Verification Against GnuCOBOL|Verification-Against-GnuCOBOL]] — run both programs, compare stdout, interpret statuses  
 * [[Demo Project Walkthrough|Demo-Project-Walkthrough]] — October month-end close sample bank  
 * [[Account and Authentication|Account-and-Authentication]] — register, login, private projects  
+* [[AI Review|AI-Review]] — optional Gemini review of each program, with matches and concerns by line  
 
 ## Solution process flow (design presentation)
 Legacy source → upload checks → project service → analysis / conversion → storage → output check (and optional AI review) → download. The API is the only layer that touches the converter and the database; uploaded code runs only in the runner service.
