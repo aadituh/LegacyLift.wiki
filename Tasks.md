@@ -1,4 +1,4 @@
-**Authors:** Spencer Peloquin, Aaditya Ghimire
+**Authors:** Spencer Peloquin, Aaditya Ghimire, Darius Itam
 
 # Tasks
 Instructions for specific tasks within each interface, aligned with the functional requirements and the live demo script.
@@ -11,10 +11,12 @@ Instructions for specific tasks within each interface, aligned with the function
 * [[Download Generated Python|Download-Generated-Python]]  
 * [[Convert Standalone Programs|Convert-Standalone-Programs]]  
 * [[Create an Account and Sign In|Create-an-Account-and-Sign-In]]  
+* [[Request an AI Review|Request-an-AI-Review]]  
+* [[Edit Generated Python|Edit-Generated-Python]]  
 
 ## Live demo sequence (design presentation)
 1. Upload all 10 sample bank files as one project  
 2. Review dependencies (BANKMAIN calls TXNPOST and INTCALC)  
 3. Convert — COBOL beside Python, with review notes  
 4. Run both — same data, clear result per program (`docker compose up --build`)  
-5. Optional AI review — advice by line on top of verify  
+5. Optional AI review — advice by line on top of verify (see [[Request an AI Review|Request-an-AI-Review]])  
