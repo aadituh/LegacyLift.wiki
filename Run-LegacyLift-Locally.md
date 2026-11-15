@@ -1,4 +1,4 @@
-**Authors:** Aaditya Ghimire
+**Authors:** Aaditya Ghimire, Jordan Kemelhar
 
 # Run LegacyLift Locally
 Start the whole product on your own computer with one command. This is the setup that includes verification against GnuCOBOL.
