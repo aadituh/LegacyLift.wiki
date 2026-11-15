@@ -1,8 +1,8 @@
 # LegacyLift Wiki
    [[Home]]  
-   [[Table of Contents|Table-of-Contents]]  
-   [[Glossary and Definitions|Glossary-and-Definitions]]  
    [[References|References]]  
+   [[Glossary and Definitions|Glossary-and-Definitions]]  
+   [[Table of Contents|Table-of-Contents]]  
    [[Team Members|Team-Members]]
 
 <details open>
