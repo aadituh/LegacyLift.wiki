@@ -17,9 +17,11 @@ Verification answers one question: does the Python draft print the same text as 
 ## Results
 | Status on the page | Meaning |
 | --- | --- |
-| **Verified** | COBOL and Python printed the same output. |
+| **Verified** | COBOL and Python printed the same output. Every row in the table says **Match**. |
 | **Mismatch** | The outputs differ, or one program did not compile or finish. The table marks each differing line and a message gives the reason for a failure. |
 | **Not compared** | Verification is not available where the app is running, so nothing was run. |
+
+The badge on each card is that program's result. **Verify output** at the top of Convert is the result for the whole project: it shows **Mismatch** if any program does not match.
 
 A **Verified** result covers the data files in the project. Add data files for other cases you want to check.
 
@@ -35,12 +37,18 @@ Uploaded COBOL and generated Python run only in the runner, a separate service w
 The runner starts with `docker compose up` (see [[Run LegacyLift Locally|Run-LegacyLift-Locally]]). Where it is not running, every result is **Not compared**.
 
 ## Sample bank results
+Results for the demo project (see [[Load Demo Project|Load-Demo-Project]]) with LegacyLift started by Docker:
+
 | Program | Result | Notes |
 | --- | --- | --- |
-| `MONTHEND` | Verified | 8 lines match, ending `TOTAL BALANCE:   000016140.37` |
-| `FEESCHED` | Verified | 5 lines match |
-| `BANKMAIN` | Mismatch | The table shows the statement lines the draft does not print yet |
+| `MONTHEND` | Verified | 8 of 8 lines match, ending `TOTAL BALANCE:   000016140.37` |
+| `FEESCHED` | Verified | 5 of 5 lines match |
+| `BANKMAIN` | Mismatch | 18 of 20 lines differ. The first two lines match |
 | `TXNPOST`, `INTCALC` | Checked inside `BANKMAIN` | No separate result |
+
+**Figure 1.** The **Audit report** view on Convert after verifying the demo project.
+
+![Audit report view with BANKMAIN marked Mismatch, FEESCHED and MONTHEND marked Verified, and TXNPOST and INTCALC running inside BANKMAIN](images/verify-audit-report.png)
 
 ## Verification and AI review
 * **Verification** runs both programs and reports Verified or Mismatch. It is the evidence for the data you supplied.
