@@ -18,7 +18,7 @@ The figures on this page use the demo project (see [[Load Demo Project|Load-Demo
    ![Convert page with the message "Converted 5 program(s). Comparing COBOL and Python outputs." and Verify output showing Running](images/verify-running.png)
 
 3. Wait until **Verify output** shows a result. Select a program in the file tabs.
-4. Scroll down to **Verification for** *program name*. The badge is the result for that program: **Verified**, **Mismatch**, or **Not compared**. The sentence next to the badge describes the whole project's run, not only this program.
+4. Scroll down to **Verification for** *program name*. The badge is the result for that program: **Verified**, **Mismatch**, or **Not compared**. The result for the whole project is at the top of the page, under **Verify output**.
 
    **Figure 2.** A **Verified** result. All 8 lines match.
 
@@ -61,8 +61,10 @@ The table shows the first 200 lines. Click **Show all** *N* **rows** for the res
 ## Messages you may see
 | Message | Where | What it means |
 | --- | --- | --- |
-| "COBOL and Python outputs matched for every program." | Next to the badge, and at the top of the page | Every main program printed the same output. |
-| "COBOL and Python outputs differed, or a program failed to run." | Next to the badge, and at the top of the page | At least one program in the project did not match. Check each program's badge to see which one. |
+| "COBOL and Python outputs match." | Next to a **Verified** badge | This program printed the same output. |
+| "Outputs differed or a program failed." | Next to a **Mismatch** badge | This program printed different output, or did not compile or finish. |
+| "COBOL and Python outputs matched for every program." | Top of the page | Every main program in the project printed the same output. |
+| "COBOL and Python outputs differed, or a program failed to run." | Top of the page | At least one program did not match. Check each program's badge to see which one. |
 | "The outputs differ." | Red box on a **Mismatch** card | This program printed different lines. Read the highlighted rows and the program's review notes. |
 | "*Name* runs inside *caller*. Its output is checked with the caller." | Card of a called program | Open the calling program's result. |
 | "Verification is unavailable. No outputs were compared." | Next to a **Not compared** badge | Start LegacyLift with Docker, then click **Run verification again**. |
