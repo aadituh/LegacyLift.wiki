@@ -1,4 +1,4 @@
-**Authors:** Spencer Peloquin, Darius Itam
+**Authors:** Spencer Peloquin, Darius Itam, Aaditya Ghimire
 
 # Welcome to LegacyLift
 > "AI Pipeline for Legacy Code Modernization"
