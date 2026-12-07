@@ -2,6 +2,8 @@
 
 # Login and Registration
 The **Sign in** and **Create account** pages come before everything else in LegacyLift. The workspace pages (Upload, Convert, Export, and Batch conversion) open only for a signed-in account, and each project is visible only to the account that created it [11], [12].
+<img width="789" height="928" alt="LegacyLift-Login-Page" src="https://github.com/user-attachments/assets/c27418d5-3533-4350-9b10-1d6b477cb646" />
+
 
 ## Where to find the pages
 | Page | Address | How to open it |
