@@ -2,6 +2,7 @@
 
 # Export Page
 Export lets users download generated `.py` files and review run history after conversion (and verification).
+<img width="2370" height="1075" alt="LegacyLift-Export-Page" src="https://github.com/user-attachments/assets/b6149d81-68a3-4da1-97cd-ac992310822a" />
 
 ## Run history and export (requirements §3.1.11)
 * Each analyze, convert, and verify step is saved as a run with time, status, and results.  
