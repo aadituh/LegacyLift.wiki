@@ -3,7 +3,7 @@
 # Upload Page
 Welcome to the **Upload Page** guide for LegacyLift!
 
-*![LegacyLift COBOL Upload](https://1drv.ms/i/c/f14f67f5b04cdbf3/IQADC8nqZjk9QYa2O9yZO6S2AWHzS-qvJbQdJwfMw0Wv_Os?e=FGMagW)
+![LegacyLift COBOL Upload](https://1drv.ms/i/c/f14f67f5b04cdbf3/IQQDC8nqZjk9QYa2O9yZO6S2AWuCNhuhmdaL1wg1Lux1dyw)
 
 ***
 * Users land here to create a project, open a saved project, or load the demo.  
