@@ -2,7 +2,8 @@
 
 # Upload Page
 Welcome to the **Upload Page** guide for LegacyLift!
-<img width="2490" height="1297" alt="LegacyLift-Upload-Page" src="https://github.com/user-attachments/assets/29248d4a-7d43-4ad4-98d8-370de06f8ca9" />
+<img width="1863" height="1258" alt="LegacyLift-Upload-Page-2" src="https://github.com/user-attachments/assets/29f16658-bbc7-46dc-9283-7ac1d758d8d4" />
+
 
 ***
 * Users land here to create a project, open a saved project, or load the demo.  
