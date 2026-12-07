@@ -2,8 +2,7 @@
 
 # Upload Page
 Welcome to the **Upload Page** guide for LegacyLift!
-
-![LegacyLift COBOL Upload](https://1drv.ms/i/c/f14f67f5b04cdbf3/IQQDC8nqZjk9QYa2O9yZO6S2AWuCNhuhmdaL1wg1Lux1dyw)
+<img width="2490" height="1297" alt="LegacyLift-Upload-Page" src="https://github.com/user-attachments/assets/29248d4a-7d43-4ad4-98d8-370de06f8ca9" />
 
 ***
 * Users land here to create a project, open a saved project, or load the demo.  
