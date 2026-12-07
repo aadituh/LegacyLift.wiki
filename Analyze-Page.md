@@ -2,6 +2,8 @@
 
 # Analyze Page
 The Analyze view shows how files in the current project depend on each other—COPY, CALL, and PERFORM links—plus program structure (divisions, fields, paragraphs). Unresolved references are flagged when the target is missing from the project.
+<img width="2016" height="1213" alt="LegacyLift-Analyze-Page" src="https://github.com/user-attachments/assets/34da4bc3-ccda-4756-b17b-4b827224cff1" />
+
 
 ## What reviewers see (design presentation / requirements)
 * Dependency list for the selected program: what it copies, calls, and performs, plus fields and paragraphs.  
